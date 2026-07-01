@@ -1,0 +1,55 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh; 
+    width: 100vw; 
+    margin: 0; 
+    background-color:#f7aae385;
+}
+
+#container {
+    width: 80%;
+    height:100%;
+    margin: 0 auto;
+}
+
+#container header {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    height: 100px;
+    width: 100%;   
+    
+}
+
+#container header img {
+    max-height: 105px;
+}
+
+#container header .toggle {
+    display: none;
+    height: 20px;
+    width: 20px;
+}
+
+.Link-do-cabecalho {
+    font-family:fantasy;
+    font-weight: 500;
+    text-decoration: none;
+    color: #a15e80d7;
+    font-size: 15pt;
+    padding: 10px;
+    background-color: rgba(243, 182, 240, 0.925);
+    border-radius: 15px;
+    
+    
+}
+
+Link-do-cabecalho:hover{
+    
+    box-shadow: 5px 5px 5px 1px;
+    background-color: rgb(97, 169, 172);
+}
+
